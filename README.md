@@ -1,5 +1,5 @@
 # EX No.6.2.DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
-## DATE:
+## DATE:04/12/2026
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -29,6 +29,7 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 
 ### STEP 2: Importing the components.
 Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+<img width="1920" height="1080" alt="Screenshot (70)" src="https://github.com/user-attachments/assets/87548517-c87e-4be5-9319-454e63aed083" />
 
 ### STEP 3: 
 We place the base model onto the X-Y plane.
@@ -37,17 +38,17 @@ We place the base model onto the X-Y plane.
 Then we align the imported, Gear linkage model, in its respective slot of the base.
 For aligning the component onto the base, we use the align option, available in Modify>Align.
 For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+<img width="1920" height="1080" alt="Screenshot (72)" src="https://github.com/user-attachments/assets/a0309da2-ebc5-44a9-9cc1-11c98f43044b" />
 
 ### STEP 5: 
 We follow the same steps for aligning the components onto their respective      slots on the base component.
+<img width="1920" height="1080" alt="Screenshot (71)" src="https://github.com/user-attachments/assets/aa978270-461d-41e7-8833-9452e749ea19" />
 
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
 
-## INPUT: 
-![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
-
 ## OUTPUT:
+<img width="1920" height="1080" alt="Screenshot (66)" src="https://github.com/user-attachments/assets/c3acf833-86a9-4707-9122-b8cfea8fce9d" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
